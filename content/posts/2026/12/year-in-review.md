@@ -21,8 +21,10 @@ not hoping they keep going.
 Honestly, I don't feel great about that? But I've got some projects that I'm
 working on that I hope to get out, or at least mostly finished, in 2027. One of
 them is the transbian subversive porn game which I'm sure you've heard me talk
-about if you follow me on bsky, the other is an idea I've been [cooking for
-years]({{<ref "/posts/2024/05/who-cares-nofly.md" >}}) and that *might* be a bad
+about if you follow me on bsky, the other is an idea I've been
+<!--  cooking for years]({{<ref "/posts/2024/05/who-cares-nofly.md" >}}) -->
+cooking for years
+and that *might* be a bad
 idea, but it's also one that everyone I pitch it to tells me I HAVE to make. So.
 We'll see how it all shakes out.
 
