@@ -1,5 +1,5 @@
 baseURL = 'https://intangiblematter.github.io'
-locale = 'en'
+#locale = 'en'
 title = 'IntangibleMatter'
 theme = 'intangibletheme23'
 enableGitInfo = true
@@ -30,8 +30,8 @@ enableRobotsTXT = true
         #pre = "personal"
         #url = "/personal/"
         #weight = 4
-[language]
-	locale = 'en-ca'
+#[language]
+#	locale = 'en-ca'
 
 
 [permalinks]
